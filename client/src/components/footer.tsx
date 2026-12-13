@@ -116,6 +116,16 @@ export default function Footer() {
                   Blood Cancer United (formerly LLS)
                 </a>
               </p>
+              <p className="mt-2">
+                Founded by{" "}
+                <a
+                  href="https://rehanraj.com/"
+                  className="text-uplift-red hover:text-red-300 transition-colors"
+                  data-testid="link-footer-founder"
+                >
+                  Rehan Raj
+                </a>
+              </p>
               <p className="mt-2 text-sm">
                 Website made by <span className="text-uplift-red font-semibold">Rehan Raj</span>
               </p>
