@@ -28,7 +28,7 @@ export default function Footer() {
                 <Instagram className="w-5 h-5" />
               </a>
               <a 
-                href="mailto:rehan.raj@lhssa.org" 
+                href="mailto:rehan@uselumora.co" 
                 className="text-gray-400 hover:text-white transition-colors"
                 data-testid="link-footer-email"
               >
@@ -84,7 +84,7 @@ export default function Footer() {
               </li>
               <li className="flex items-center">
                 <Mail className="w-4 h-4 mr-2" />
-                rehan.raj@lhssa.org
+                rehan@uselumora.co
               </li>
               <li className="flex items-center">
                 <Phone className="w-4 h-4 mr-2" />

@@ -105,7 +105,7 @@ export default function FAQ() {
             Have another question?
           </p>
           <a 
-            href="mailto:rehan.raj@lhssa.org"
+            href="mailto:rehan@uselumora.co"
             className="inline-flex items-center px-6 py-3 bg-uplift-red text-white rounded-full font-semibold hover:bg-red-800 transition-colors"
           >
             Contact Us

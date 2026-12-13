@@ -57,7 +57,7 @@ DONATION IMPACT (per dollar):
 
 CONTACT & SOCIAL:
 - Instagram: @theupliftproject25
-- Email: rehan.raj@lhssa.org
+- Email: rehan@uselumora.co
 - Website: theupliftproject.us
 
 KEY FACTS:
@@ -135,7 +135,7 @@ Be helpful, encouraging, and focused on the mission. Keep responses concise and 
         apiKey: !!import.meta.env.VITE_OPENAI_API_KEY
       });
       
-      let errorText = "I'm having trouble connecting right now. You can always contact us directly at rehan.raj@lhssa.org or check out our Instagram @theupliftproject25!";
+      let errorText = "I'm having trouble connecting right now. You can always contact us directly at rehan@uselumora.co or check out our Instagram @theupliftproject25!";
       
       if (error?.message?.includes('not configured')) {
         errorText = "OpenAI API key is not configured. Please check the environment variables.";

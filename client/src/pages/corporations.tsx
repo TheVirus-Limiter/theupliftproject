@@ -400,7 +400,7 @@ export default function Corporations() {
                 <Button
                   variant="outline"
                   className="flex items-center border-uplift-red text-uplift-red hover:shadow-lg"
-                  onClick={() => window.open('mailto:rehan.raj@lhssa.org?subject=Corporate Partnership Inquiry - The Uplift Project', '_blank')}
+                  onClick={() => window.open('mailto:rehan@uselumora.co?subject=Corporate Partnership Inquiry - The Uplift Project', '_blank')}
                 >
                   <Mail className="w-5 h-5 mr-2" />
                   Email Us
@@ -415,7 +415,7 @@ export default function Corporations() {
                 </Button>
               </div>
               <div className="mt-4 space-y-1 text-sm text-gray-600">
-                <p>rehan.raj@lhssa.org</p>
+                <p>rehan@uselumora.co</p>
                 <p>(726) 220-7209</p>
               </div>
             </div>
